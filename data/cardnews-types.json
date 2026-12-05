@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/cardnews-types.schema.json",
+  "version": 1,
+  "items": [
+    {
+      "id": "illustration",
+      "name": "일러스트형",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "photo_editorial",
+      "name": "사진·에디토리얼형",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "hand_drawing",
+      "name": "손그림형",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "typography",
+      "name": "타이포그래피형",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "premium_brand",
+      "name": "프리미엄·브랜드형",
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": "infographic",
+      "name": "인포그래픽형",
+      "enabled": true,
+      "order": 6
+    }
+  ]
+}
+

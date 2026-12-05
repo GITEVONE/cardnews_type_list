@@ -1,0 +1,14 @@
+{
+  "name": "makecardnewstypelist",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/build.mjs --validate-only",
+    "build": "node scripts/build.mjs --out dist",
+    "test": "node scripts/test.mjs"
+  }
+}
+
